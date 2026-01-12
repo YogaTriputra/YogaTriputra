@@ -21,10 +21,12 @@ Frontend learner & UI/UX designer
 
 ## 🎨 Design Tools
 
-![Canva](https://img.shields.io/badge/Canva-Expert-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-Expert-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Adobe](https://img.shields.io/badge/Adobe-Tools-FF0000?style=for-the-badge&logo=adobe&logoColor=white)
-![Affinity](https://img.shields.io/badge/Affinity-Designer-1B72BE?style=for-the-badge&logo=affinitydesigner&logoColor=white)
+## 🎨 Design Tools
+
+![Canva](https://img.shields.io/badge/Canva-Confident-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-Confident-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Affinity Designer](https://img.shields.io/badge/Affinity-Designer-1B72BE?style=for-the-badge&logo=affinitydesigner&logoColor=white)
+
 
 
 ---
