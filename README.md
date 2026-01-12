@@ -19,7 +19,6 @@ Frontend learner & UI/UX designer
 
 ---
 
-## 🎨 Design Tools
 
 ## 🎨 Design Tools
 
