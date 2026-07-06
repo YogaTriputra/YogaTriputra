@@ -1,44 +1,58 @@
-<div align="center">
+<h1 align="center">Hi 👋, I'm Yoga Setia Triputra</h1>
 
-# 👋 Hi, I'm Yoga Setia Triputra
+<h3 align="center">
+Frontend Developer • UI/UX Designer • Informatics Student
+</h3>
 
-### Frontend Developer • UI/UX Designer • Informatics Student
+<p align="center">
+Building modern websites with clean UI and enjoyable user experiences.
+</p>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&pause=1000&color=4FC3F7&center=true&vCenter=true&width=600&lines=Frontend+Developer;UI%2FUX+Designer;Always+Learning+Something+New" />
-
-</div>
-
----
-
-## 🚀 About Me
-
-💻 Currently learning Frontend Development
-
-🎨 Passionate about UI/UX Design
-
-📍 Sleman, Yogyakarta
-
-🌱 Learning React, Tailwind CSS & JavaScript
+<p align="center">
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Frontend+Developer;UI%2FUX+Designer;React+Learner;Always+Learning+New+Things"/>
+</p>
 
 ---
 
-## 🛠 Tech Stack
+# 👨‍💻 About Me
+
+- 🎓 Informatics Student
+- 💙 Passionate about Frontend Development
+- 🎨 UI/UX Design Enthusiast
+- 🌱 Currently learning **React, Tailwind CSS, JavaScript**
+- 📍 Sleman, Yogyakarta
+
+---
+
+# 🚀 Tech Stack
 
 ### Frontend
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react,vite,tailwind" />
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,vite,tailwind"/>
+
 </p>
 
-### Design
+### Design Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=figma,ps,ai" />
+
+<img src="https://skillicons.dev/icons?i=figma,ps,ai"/>
+
+</p>
+
+### Tools
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,npm"/>
+
 </p>
 
 ---
 
-## 📊 GitHub Stats
+# 📈 GitHub Statistics
 
 <p align="center">
 
@@ -48,27 +62,51 @@
 
 </p>
 
----
+<p align="center">
 
-## 🔥 Current Projects
+<img src="https://github-readme-streak-stats.herokuapp.com?user=YogaTriputra&theme=tokyonight&hide_border=true"/>
 
-- ☕ Locan Coffee Website
-- 🦷 Dental Clinic Management System (C++)
-- 🔧 TukangAja Frontend
+</p>
 
 ---
 
-## 🎯 Currently Learning
+# 🚀 Featured Projects
 
-- React
-- Tailwind CSS
-- Git & GitHub
-- UI Design System
-- Responsive Web Design
+### ☕ Locan Coffee Website
+Modern coffee shop website with responsive design.
+
+### 🔧 TukangAja
+Service marketplace website focused on students and boarding house residents.
+
+### 🦷 Dental Clinic Management System
+Desktop application using C++ Data Structures.
+
+### 📡 IoT Smart Chicken Coop
+IoT simulation project using ESP32 and Wokwi.
 
 ---
 
-## 📫 Connect With Me
+# 📚 Currently Learning
+
+- ⚛ React
+- 🎨 Tailwind CSS
+- 💻 JavaScript ES6+
+- 🧩 Component-based UI
+- 📱 Responsive Web Design
+
+---
+
+# 🎯 2026 Goals
+
+- ✅ Build more real-world projects
+- ✅ Master React
+- ✅ Learn Next.js
+- ✅ Improve UI/UX skills
+- ✅ Contribute to Open Source
+
+---
+
+# 📫 Connect With Me
 
 <p align="left">
 
@@ -76,7 +114,7 @@
 <img src="https://skillicons.dev/icons?i=instagram"/>
 </a>
 
-<a href="mailto:yogasetiatriputra@email.com">
+<a href="mailto:yogasetiatriputra@gmail.com">
 <img src="https://skillicons.dev/icons?i=gmail"/>
 </a>
 
@@ -84,8 +122,18 @@
 
 ---
 
+<p align="center">
+
+<img src="https://komarev.com/ghpvc/?username=YogaTriputra&label=Profile%20Views&color=38BDF8&style=for-the-badge"/>
+
+</p>
+
+---
+
 <div align="center">
 
-⭐ Learning by Doing ⭐
+### ⭐ Thanks for visiting my profile!
+
+**"Learning by Doing 🚀"**
 
 </div>
