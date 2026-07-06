@@ -1,51 +1,91 @@
-## 👋 YogaTriputra
+<div align="center">
 
-Frontend learner & UI/UX designer
+# 👋 Hi, I'm Yoga Setia Triputra
 
----
+### Frontend Developer • UI/UX Designer • Informatics Student
 
-## 🌐 Links
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&pause=1000&color=4FC3F7&center=true&vCenter=true&width=600&lines=Frontend+Developer;UI%2FUX+Designer;Always+Learning+Something+New" />
 
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/yoggaaw._/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yogasetiatriputra@gmail.com)
-
----
-
-## 💻 Frontend (Learning)
-
-![HTML5](https://img.shields.io/badge/HTML5-Beginner-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-Beginner-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-Learning-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+</div>
 
 ---
 
+## 🚀 About Me
 
-## 🎨 Design Tools
+💻 Currently learning Frontend Development
 
-![Canva](https://img.shields.io/badge/Canva-Confident-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-Confident-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Adobe Photoshop](https://img.shields.io/badge/Adobe-Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
-![Adobe Illustrator](https://img.shields.io/badge/Adobe-Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white)
-![Affinity Designer](https://img.shields.io/badge/Affinity-Designer-1B72BE?style=for-the-badge&logo=affinitydesigner&logoColor=white)
+🎨 Passionate about UI/UX Design
 
+📍 Sleman, Yogyakarta
 
+🌱 Learning React, Tailwind CSS & JavaScript
 
 ---
 
-⭐ *Learning by doing*
+## 🛠 Tech Stack
 
+### Frontend
 
-<!--
-**YogaTriputra/YogaTriputra** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,vite,tailwind" />
+</p>
 
-Here are some ideas to get you started:
+### Design
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p>
+<img src="https://skillicons.dev/icons?i=figma,ps,ai" />
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YogaTriputra&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YogaTriputra&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+---
+
+## 🔥 Current Projects
+
+- ☕ Locan Coffee Website
+- 🦷 Dental Clinic Management System (C++)
+- 🔧 TukangAja Frontend
+
+---
+
+## 🎯 Currently Learning
+
+- React
+- Tailwind CSS
+- Git & GitHub
+- UI Design System
+- Responsive Web Design
+
+---
+
+## 📫 Connect With Me
+
+<p align="left">
+
+<a href="https://www.instagram.com/yoggaaw._/">
+<img src="https://skillicons.dev/icons?i=instagram"/>
+</a>
+
+<a href="mailto:yogasetiatriputra@email.com">
+<img src="https://skillicons.dev/icons?i=gmail"/>
+</a>
+
+</p>
+
+---
+
+<div align="center">
+
+⭐ Learning by Doing ⭐
+
+</div>
