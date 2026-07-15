@@ -81,9 +81,6 @@ Service marketplace website focused on students and boarding house residents.
 ### 🦷 Dental Clinic Management System
 Desktop application using C++ Data Structures.
 
-### 📡 IoT Smart Chicken Coop
-IoT simulation project using ESP32 and Wokwi.
-
 ---
 
 # 📚 Currently Learning
