@@ -10,7 +10,13 @@
 
 <br>
 
-<img src="https://i.pinimg.com/originals/d3/83/ed/d383eda86889d683b634259b14bb8175.gif" width="300">
+<p align="center">
+  <img 
+    src="https://i.pinimg.com/originals/d3/83/ed/d383eda86889d683b634259b14bb8175.gif"
+    width="300"
+    style="border-radius: 20px;"
+  >
+</p>
 
 </div>
 
