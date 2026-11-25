@@ -6,7 +6,7 @@
 
 **Frontend Developer · UI/UX Designer · Informatics Student**
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Crafting+clean+interfaces;Learning+React+%26+Next.js;Turning+ideas+into+projects;Learning+by+building"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Crafting+clean+interfaces;Building+with+React+%26+Next.js;Exploring+Flutter+%26+IoT;Learning+by+building"/>
 
 <br>
 
@@ -15,6 +15,7 @@
     src="https://i.pinimg.com/originals/d3/83/ed/d383eda86889d683b634259b14bb8175.gif"
     width="300"
     style="border-radius: 20px;"
+    alt="Coding aesthetic"
   >
 </p>
 
@@ -26,7 +27,7 @@
 
 I'm an Informatics student who enjoys turning ideas into **real, usable interfaces**.
 
-My main interest is frontend development and UI/UX, but I like experimenting outside my comfort zone — from desktop applications and bots to new frameworks and technologies.
+My main focus is frontend development and UI/UX, while also experimenting outside my comfort zone — from mobile & IoT apps and AI chatbots to desktop systems.
 
 I learn best by **building things**, breaking them, figuring out why they broke, and building them better.
 
@@ -40,13 +41,13 @@ I learn best by **building things**, breaking them, figuring out why they broke,
 │  🎨  UI / UX          Designing interfaces people   │
 │                       actually enjoy using          │
 │                                                     │
-│  ⚛️  Frontend         React • Next.js • JavaScript │
+│  ⚛️  Frontend         React • Next.js • TypeScript  │
 │                                                     │
-│  🧠  Programming      Learning how things work     │
-│                       beyond the UI                 │
+│  📱  Mobile & IoT     Flutter apps connected to     │
+│                       real-world hardware & AI      │
 │                                                     │
-│  🧪  Experiments      Trying new ideas through     │
-│                       small & weird projects        │
+│  🧠  Fundamentals     Data structures, C++, Python, │
+│                       and how things work underneath│
 │                                                     │
 └─────────────────────────────────────────────────────┘
 ```
@@ -55,55 +56,83 @@ I learn best by **building things**, breaking them, figuring out why they broke,
 
 ## 🧰 My Toolbox
 
-### Frontend
+### Frontend & Mobile
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,vite,tailwind"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vite,tailwind,flutter,dart"/>
 
 ### Programming
 
 <img src="https://skillicons.dev/icons?i=cpp,python,cs"/>
 
-### Design
+### Design & Tools
 
-<img src="https://skillicons.dev/icons?i=figma,ps,ai"/>
-
-### Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,npm"/>
+<img src="https://skillicons.dev/icons?i=figma,ps,ai,git,github,vscode,npm"/>
 
 ---
 
-## 🚧 Things I've Built
+## 🚀 Featured Projects
 
-### ☕ Locan Coffee
+<table>
+<tr>
+<td width="50%" valign="top">
 
-A modern coffee shop website built around a clean visual identity and responsive user experience.
+### 🌐 [Personal Portfolio (`yoga-dev`)](https://github.com/YogaTriputra/yoga-dev)
 
-`Frontend` `UI/UX` `Responsive Design`
+Personal portfolio website featuring a clean blue & dark navy visual identity, interactive project carousel, and a built-in one-page PDF CV.
 
----
+`Next.js` `React` `TypeScript` `Tailwind CSS` `Motion`
+
+🔗 [Live Demo](https://yoga-dev-sandy.vercel.app) · [Repository](https://github.com/YogaTriputra/yoga-dev)
+
+</td>
+<td width="50%" valign="top">
+
+### 🍄 [JaTim — Smart Mushroom IoT](https://github.com/YogaTriputra/jatim-smart-mushroom-iot)
+
+Flutter mobile app integrated with **ESP32 + DHT22** sensors for real-time oyster mushroom farm monitoring, automated actuator control, harvest tracking, and an AI cultivation assistant (**Miko AI**).
+
+`Flutter` `Dart` `IoT` `ESP32` `AI Assistant`
+
+🔗 [Repository](https://github.com/YogaTriputra/jatim-smart-mushroom-iot)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🥗 [NutriLens — AI Nutrition Chatbot](https://github.com/YogaTriputra/NutriLens)
+
+AI-powered Telegram chatbot that identifies food from photos via **Google Gemini Vision** and estimates daily calories & macros using **USDA FoodData Central** and **FatSecret API**.
+
+`Python` `Telegram Bot` `Gemini Vision` `REST API`
+
+🔗 [Repository](https://github.com/YogaTriputra/NutriLens)
+
+</td>
+<td width="50%" valign="top">
+
+### 🦷 [Dental Clinic Management System](https://github.com/YogaTriputra/klinik-booking-system)
+
+Team-built C++ desktop application for managing clinic patient data and bookings, applying core data structures including **Linked List, Stack, Queue, Searching, and Sorting**.
+
+`C++` `Data Structures` `CLI / Desktop`
+
+🔗 [Repository](https://github.com/YogaTriputra/klinik-booking-system)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
 ### 🔧 TukangAja
 
-A service marketplace concept designed around the needs of students and people living in boarding houses.
+A service marketplace UI/UX concept tailored around the everyday needs of students and people living in boarding houses.
 
-`Web Design` `UI/UX` `Marketplace`
+`Web Design` `UI/UX` `Marketplace Concept`
 
----
-
-### 🦷 Dental Clinic Management System
-
-A desktop application created to practice C++ programming and data structure concepts through a practical use case.
-
-`C++` `Data Structures` `Desktop App`
-
----
-
-### 🥗 Nutrition Chatbot
-
-A Telegram chatbot designed to provide interactive nutrition assistance through a conversational interface.
-
-`Python` `Telegram` `AI` `API`
+</td>
+</tr>
+</table>
 
 ---
 
@@ -113,16 +142,16 @@ A Telegram chatbot designed to provide interactive nutrition assistance through 
 <tr>
 <td width="50%">
 
-### ⚛️ React
+### ▲ Next.js & TypeScript
 
-Building reusable components and learning better ways to structure frontend applications.
+Building production-ready web apps with modern React architecture, routing, and type safety.
 
 </td>
 <td width="50%">
 
-### ▲ Next.js
+### 📱 Flutter & IoT
 
-Learning modern full-stack React development, routing, server-side features, and application architecture.
+Connecting cross-platform mobile interfaces with real-time sensor data and AI assistants.
 
 </td>
 </tr>
@@ -132,7 +161,7 @@ Learning modern full-stack React development, routing, server-side features, and
 
 ### 🎨 UI/UX
 
-Improving visual hierarchy, interaction design, and creating interfaces that feel good to use.
+Improving visual hierarchy, motion design, and creating interfaces that feel great to use.
 
 </td>
 <td width="50%">
@@ -152,7 +181,6 @@ Exploring C# and game development as a completely different side of programming.
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=YogaTriputra&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YogaTriputra&layout=compact&theme=tokyonight&hide_border=true"/>
 
 <br><br>
@@ -166,14 +194,13 @@ Exploring C# and game development as a completely different side of programming.
 ## 🗺️ 2026
 
 ```text
-[████████████████░░░░]  Learning
+[█████████████████░░░]  Building & Learning
 
 ✓ Build more real projects
 ✓ Improve frontend fundamentals
-→ Master React
-→ Learn Next.js
-→ Explore C# & game development
-→ Build bigger projects
+✓ Ship Next.js + TypeScript portfolio
+→ Deepen React & Next.js architecture
+→ Explore Flutter, IoT & C#
 → Contribute to open source
 ```
 
@@ -182,6 +209,10 @@ Exploring C# and game development as a completely different side of programming.
 ## 📬 Let's Connect
 
 <div align="center">
+
+<a href="https://yoga-dev-sandy.vercel.app">
+<img src="https://img.shields.io/badge/Portfolio-yoga--dev-38BDF8?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
 
 <a href="mailto:yogasetiatriputra@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
